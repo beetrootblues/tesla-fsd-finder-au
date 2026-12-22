@@ -1,8 +1,10 @@
 # Task 001 — Marketplace multi-capital sweep
 
-- Status: open
+- Status: in-review
 - Project: tesla-deals
 - Posted: 2026-12-23 (Melbourne)
+- Claimed by / at: Buffy, 2026-12-23 10:24 AEDT (branch `buffy/001-marketplace-sweep`)
+- Returned for review: Buffy, 2026-12-23 10:40 AEDT — see `results/001/SUMMARY.md`
 
 ## Goal
 
