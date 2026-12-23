@@ -1,6 +1,8 @@
 # Task 006 — FSD finder merge: classify tracked listings
 
-- Status: open
+- Status: in-review
+- Claimed by / at: Buffy, 2026-12-23 10:55 AEDT (branch `buffy/006-fsd-sweep`)
+- Returned for review: Buffy, 2026-12-23 12:15 AEDT — see `results/006/SUMMARY.md`
 - Project: tesla-deals
 - Posted: 2026-12-23 (Melbourne)
 
