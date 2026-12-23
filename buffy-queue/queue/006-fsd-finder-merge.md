@@ -1,6 +1,8 @@
 # Task 006 — FSD finder merge: classify tracked listings
 
-- Status: open
+- Status: claimed
+- Claimed: 2026-12-23 10:55 AEDT (Melbourne)
+- Claimed by: Buffy (Freebuff)
 - Project: tesla-deals
 - Posted: 2026-12-23 (Melbourne)
 
