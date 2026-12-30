@@ -1,8 +1,10 @@
 # Task 003 — Pre-facelift Model S LDU-evidence hunt
 
-- Status: open
+- Status: in-review
 - Project: tesla-deals
 - Posted: 2026-12-23 (Melbourne)
+- Claimed by / at: Buffy, 2026-12-23 10:42 AEDT (branch `buffy/003-prefacelift-ldu-hunt`)
+- Returned for review: Buffy, 2026-12-23 10:54 AEDT — see `results/003/SUMMARY.md`
 
 ## Goal
 
